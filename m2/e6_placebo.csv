@@ -1,0 +1,421 @@
+method,rep,fold,atype,recall,n
+Random review (no information),0,0,accrual_drift,0.125,8
+Random review (no information),0,0,expense_error,0.047619047619047616,21
+Random review (no information),0,0,missed_dividend,0.0,16
+Random review (no information),0,0,missed_split,0.0,15
+Random review (no information),0,0,stale_partial,0.06666666666666667,15
+Random review (no information),0,0,stale_price,0.14285714285714285,14
+Random review (no information),0,0,all,0.056179775280898875,89
+Rule: benchmark-adjusted move,0,0,accrual_drift,0.125,8
+Rule: benchmark-adjusted move,0,0,expense_error,0.047619047619047616,21
+Rule: benchmark-adjusted move,0,0,missed_dividend,0.0,16
+Rule: benchmark-adjusted move,0,0,missed_split,0.0,15
+Rule: benchmark-adjusted move,0,0,stale_partial,0.2,15
+Rule: benchmark-adjusted move,0,0,stale_price,0.07142857142857142,14
+Rule: benchmark-adjusted move,0,0,all,0.06741573033707865,89
+"Logistic, M1 features",0,0,accrual_drift,0.375,8
+"Logistic, M1 features",0,0,expense_error,0.047619047619047616,21
+"Logistic, M1 features",0,0,missed_dividend,1.0,16
+"Logistic, M1 features",0,0,missed_split,0.0,15
+"Logistic, M1 features",0,0,stale_partial,0.06666666666666667,15
+"Logistic, M1 features",0,0,stale_price,0.14285714285714285,14
+"Logistic, M1 features",0,0,all,0.25842696629213485,89
+"Logistic, full features",0,0,accrual_drift,0.25,8
+"Logistic, full features",0,0,expense_error,0.09523809523809523,21
+"Logistic, full features",0,0,missed_dividend,1.0,16
+"Logistic, full features",0,0,missed_split,0.06666666666666667,15
+"Logistic, full features",0,0,stale_partial,0.06666666666666667,15
+"Logistic, full features",0,0,stale_price,0.0,14
+"Logistic, full features",0,0,all,0.24719101123595505,89
+Gradient boosting,0,0,accrual_drift,0.0,8
+Gradient boosting,0,0,expense_error,0.0,21
+Gradient boosting,0,0,missed_dividend,0.6875,16
+Gradient boosting,0,0,missed_split,0.0,15
+Gradient boosting,0,0,stale_partial,0.0,15
+Gradient boosting,0,0,stale_price,0.07142857142857142,14
+Gradient boosting,0,0,all,0.1348314606741573,89
+Random forest,0,0,accrual_drift,0.125,8
+Random forest,0,0,expense_error,0.047619047619047616,21
+Random forest,0,0,missed_dividend,0.5625,16
+Random forest,0,0,missed_split,0.0,15
+Random forest,0,0,stale_partial,0.06666666666666667,15
+Random forest,0,0,stale_price,0.07142857142857142,14
+Random forest,0,0,all,0.14606741573033707,89
+Random review (no information),0,1,accrual_drift,0.4166666666666667,12
+Random review (no information),0,1,expense_error,0.0,14
+Random review (no information),0,1,missed_dividend,0.0,9
+Random review (no information),0,1,missed_split,0.0,19
+Random review (no information),0,1,stale_partial,0.08333333333333333,12
+Random review (no information),0,1,stale_price,0.07142857142857142,14
+Random review (no information),0,1,all,0.0875,80
+Rule: benchmark-adjusted move,0,1,accrual_drift,0.16666666666666666,12
+Rule: benchmark-adjusted move,0,1,expense_error,0.0,14
+Rule: benchmark-adjusted move,0,1,missed_dividend,0.1111111111111111,9
+Rule: benchmark-adjusted move,0,1,missed_split,0.10526315789473684,19
+Rule: benchmark-adjusted move,0,1,stale_partial,0.08333333333333333,12
+Rule: benchmark-adjusted move,0,1,stale_price,0.0,14
+Rule: benchmark-adjusted move,0,1,all,0.075,80
+"Logistic, M1 features",0,1,accrual_drift,0.08333333333333333,12
+"Logistic, M1 features",0,1,expense_error,0.0,14
+"Logistic, M1 features",0,1,missed_dividend,1.0,9
+"Logistic, M1 features",0,1,missed_split,0.05263157894736842,19
+"Logistic, M1 features",0,1,stale_partial,0.3333333333333333,12
+"Logistic, M1 features",0,1,stale_price,0.14285714285714285,14
+"Logistic, M1 features",0,1,all,0.2125,80
+"Logistic, full features",0,1,accrual_drift,0.0,12
+"Logistic, full features",0,1,expense_error,0.0,14
+"Logistic, full features",0,1,missed_dividend,1.0,9
+"Logistic, full features",0,1,missed_split,0.10526315789473684,19
+"Logistic, full features",0,1,stale_partial,0.08333333333333333,12
+"Logistic, full features",0,1,stale_price,0.14285714285714285,14
+"Logistic, full features",0,1,all,0.175,80
+Gradient boosting,0,1,accrual_drift,0.08333333333333333,12
+Gradient boosting,0,1,expense_error,0.0,14
+Gradient boosting,0,1,missed_dividend,1.0,9
+Gradient boosting,0,1,missed_split,0.0,19
+Gradient boosting,0,1,stale_partial,0.08333333333333333,12
+Gradient boosting,0,1,stale_price,0.07142857142857142,14
+Gradient boosting,0,1,all,0.15,80
+Random forest,0,1,accrual_drift,0.25,12
+Random forest,0,1,expense_error,0.0,14
+Random forest,0,1,missed_dividend,0.8888888888888888,9
+Random forest,0,1,missed_split,0.0,19
+Random forest,0,1,stale_partial,0.08333333333333333,12
+Random forest,0,1,stale_price,0.21428571428571427,14
+Random forest,0,1,all,0.1875,80
+Random review (no information),0,2,accrual_drift,0.25,24
+Random review (no information),0,2,expense_error,0.04,25
+Random review (no information),0,2,missed_dividend,0.0,14
+Random review (no information),0,2,missed_split,0.07142857142857142,14
+Random review (no information),0,2,stale_partial,0.05,20
+Random review (no information),0,2,stale_price,0.05263157894736842,19
+Random review (no information),0,2,all,0.08620689655172414,116
+Rule: benchmark-adjusted move,0,2,accrual_drift,0.125,24
+Rule: benchmark-adjusted move,0,2,expense_error,0.04,25
+Rule: benchmark-adjusted move,0,2,missed_dividend,0.07142857142857142,14
+Rule: benchmark-adjusted move,0,2,missed_split,0.14285714285714285,14
+Rule: benchmark-adjusted move,0,2,stale_partial,0.0,20
+Rule: benchmark-adjusted move,0,2,stale_price,0.10526315789473684,19
+Rule: benchmark-adjusted move,0,2,all,0.07758620689655173,116
+"Logistic, M1 features",0,2,accrual_drift,0.08333333333333333,24
+"Logistic, M1 features",0,2,expense_error,0.04,25
+"Logistic, M1 features",0,2,missed_dividend,1.0,14
+"Logistic, M1 features",0,2,missed_split,0.07142857142857142,14
+"Logistic, M1 features",0,2,stale_partial,0.0,20
+"Logistic, M1 features",0,2,stale_price,0.0,19
+"Logistic, M1 features",0,2,all,0.15517241379310345,116
+"Logistic, full features",0,2,accrual_drift,0.125,24
+"Logistic, full features",0,2,expense_error,0.0,25
+"Logistic, full features",0,2,missed_dividend,1.0,14
+"Logistic, full features",0,2,missed_split,0.0,14
+"Logistic, full features",0,2,stale_partial,0.05,20
+"Logistic, full features",0,2,stale_price,0.15789473684210525,19
+"Logistic, full features",0,2,all,0.1810344827586207,116
+Gradient boosting,0,2,accrual_drift,0.125,24
+Gradient boosting,0,2,expense_error,0.12,25
+Gradient boosting,0,2,missed_dividend,0.9285714285714286,14
+Gradient boosting,0,2,missed_split,0.0,14
+Gradient boosting,0,2,stale_partial,0.05,20
+Gradient boosting,0,2,stale_price,0.05263157894736842,19
+Gradient boosting,0,2,all,0.1810344827586207,116
+Random forest,0,2,accrual_drift,0.20833333333333334,24
+Random forest,0,2,expense_error,0.08,25
+Random forest,0,2,missed_dividend,0.9285714285714286,14
+Random forest,0,2,missed_split,0.0,14
+Random forest,0,2,stale_partial,0.05,20
+Random forest,0,2,stale_price,0.0,19
+Random forest,0,2,all,0.1810344827586207,116
+Random review (no information),0,3,accrual_drift,0.2631578947368421,19
+Random review (no information),0,3,expense_error,0.1111111111111111,9
+Random review (no information),0,3,missed_dividend,0.0,11
+Random review (no information),0,3,missed_split,0.0,8
+Random review (no information),0,3,stale_partial,0.05263157894736842,19
+Random review (no information),0,3,stale_price,0.0,15
+Random review (no information),0,3,all,0.08641975308641975,81
+Rule: benchmark-adjusted move,0,3,accrual_drift,0.2631578947368421,19
+Rule: benchmark-adjusted move,0,3,expense_error,0.0,9
+Rule: benchmark-adjusted move,0,3,missed_dividend,0.0,11
+Rule: benchmark-adjusted move,0,3,missed_split,0.0,8
+Rule: benchmark-adjusted move,0,3,stale_partial,0.0,19
+Rule: benchmark-adjusted move,0,3,stale_price,0.06666666666666667,15
+Rule: benchmark-adjusted move,0,3,all,0.07407407407407407,81
+"Logistic, M1 features",0,3,accrual_drift,0.2631578947368421,19
+"Logistic, M1 features",0,3,expense_error,0.0,9
+"Logistic, M1 features",0,3,missed_dividend,1.0,11
+"Logistic, M1 features",0,3,missed_split,0.25,8
+"Logistic, M1 features",0,3,stale_partial,0.05263157894736842,19
+"Logistic, M1 features",0,3,stale_price,0.13333333333333333,15
+"Logistic, M1 features",0,3,all,0.25925925925925924,81
+"Logistic, full features",0,3,accrual_drift,0.15789473684210525,19
+"Logistic, full features",0,3,expense_error,0.0,9
+"Logistic, full features",0,3,missed_dividend,1.0,11
+"Logistic, full features",0,3,missed_split,0.0,8
+"Logistic, full features",0,3,stale_partial,0.05263157894736842,19
+"Logistic, full features",0,3,stale_price,0.0,15
+"Logistic, full features",0,3,all,0.18518518518518517,81
+Gradient boosting,0,3,accrual_drift,0.05263157894736842,19
+Gradient boosting,0,3,expense_error,0.0,9
+Gradient boosting,0,3,missed_dividend,0.8181818181818182,11
+Gradient boosting,0,3,missed_split,0.125,8
+Gradient boosting,0,3,stale_partial,0.05263157894736842,19
+Gradient boosting,0,3,stale_price,0.0,15
+Gradient boosting,0,3,all,0.14814814814814814,81
+Random forest,0,3,accrual_drift,0.3157894736842105,19
+Random forest,0,3,expense_error,0.0,9
+Random forest,0,3,missed_dividend,0.7272727272727273,11
+Random forest,0,3,missed_split,0.0,8
+Random forest,0,3,stale_partial,0.05263157894736842,19
+Random forest,0,3,stale_price,0.0,15
+Random forest,0,3,all,0.18518518518518517,81
+Random review (no information),0,4,accrual_drift,0.18181818181818182,11
+Random review (no information),0,4,expense_error,0.0,17
+Random review (no information),0,4,missed_dividend,0.0,19
+Random review (no information),0,4,missed_split,0.05555555555555555,18
+Random review (no information),0,4,stale_partial,0.26666666666666666,15
+Random review (no information),0,4,stale_price,0.0,11
+Random review (no information),0,4,all,0.07692307692307693,91
+Rule: benchmark-adjusted move,0,4,accrual_drift,0.09090909090909091,11
+Rule: benchmark-adjusted move,0,4,expense_error,0.058823529411764705,17
+Rule: benchmark-adjusted move,0,4,missed_dividend,0.05263157894736842,19
+Rule: benchmark-adjusted move,0,4,missed_split,0.0,18
+Rule: benchmark-adjusted move,0,4,stale_partial,0.06666666666666667,15
+Rule: benchmark-adjusted move,0,4,stale_price,0.09090909090909091,11
+Rule: benchmark-adjusted move,0,4,all,0.054945054945054944,91
+"Logistic, M1 features",0,4,accrual_drift,0.09090909090909091,11
+"Logistic, M1 features",0,4,expense_error,0.0,17
+"Logistic, M1 features",0,4,missed_dividend,1.0,19
+"Logistic, M1 features",0,4,missed_split,0.0,18
+"Logistic, M1 features",0,4,stale_partial,0.0,15
+"Logistic, M1 features",0,4,stale_price,0.0,11
+"Logistic, M1 features",0,4,all,0.21978021978021978,91
+"Logistic, full features",0,4,accrual_drift,0.09090909090909091,11
+"Logistic, full features",0,4,expense_error,0.058823529411764705,17
+"Logistic, full features",0,4,missed_dividend,1.0,19
+"Logistic, full features",0,4,missed_split,0.05555555555555555,18
+"Logistic, full features",0,4,stale_partial,0.0,15
+"Logistic, full features",0,4,stale_price,0.0,11
+"Logistic, full features",0,4,all,0.24175824175824176,91
+Gradient boosting,0,4,accrual_drift,0.09090909090909091,11
+Gradient boosting,0,4,expense_error,0.058823529411764705,17
+Gradient boosting,0,4,missed_dividend,0.7894736842105263,19
+Gradient boosting,0,4,missed_split,0.0,18
+Gradient boosting,0,4,stale_partial,0.0,15
+Gradient boosting,0,4,stale_price,0.0,11
+Gradient boosting,0,4,all,0.18681318681318682,91
+Random forest,0,4,accrual_drift,0.18181818181818182,11
+Random forest,0,4,expense_error,0.0,17
+Random forest,0,4,missed_dividend,0.631578947368421,19
+Random forest,0,4,missed_split,0.0,18
+Random forest,0,4,stale_partial,0.06666666666666667,15
+Random forest,0,4,stale_price,0.18181818181818182,11
+Random forest,0,4,all,0.18681318681318682,91
+Random review (no information),1,0,accrual_drift,0.16666666666666666,12
+Random review (no information),1,0,expense_error,0.058823529411764705,17
+Random review (no information),1,0,missed_dividend,0.0,18
+Random review (no information),1,0,missed_split,0.06666666666666667,15
+Random review (no information),1,0,stale_partial,0.16666666666666666,18
+Random review (no information),1,0,stale_price,0.3,10
+Random review (no information),1,0,all,0.1111111111111111,90
+Rule: benchmark-adjusted move,1,0,accrual_drift,0.3333333333333333,12
+Rule: benchmark-adjusted move,1,0,expense_error,0.0,17
+Rule: benchmark-adjusted move,1,0,missed_dividend,0.0,18
+Rule: benchmark-adjusted move,1,0,missed_split,0.0,15
+Rule: benchmark-adjusted move,1,0,stale_partial,0.1111111111111111,18
+Rule: benchmark-adjusted move,1,0,stale_price,0.1,10
+Rule: benchmark-adjusted move,1,0,all,0.07777777777777778,90
+"Logistic, M1 features",1,0,accrual_drift,0.08333333333333333,12
+"Logistic, M1 features",1,0,expense_error,0.0,17
+"Logistic, M1 features",1,0,missed_dividend,1.0,18
+"Logistic, M1 features",1,0,missed_split,0.13333333333333333,15
+"Logistic, M1 features",1,0,stale_partial,0.0,18
+"Logistic, M1 features",1,0,stale_price,0.2,10
+"Logistic, M1 features",1,0,all,0.25555555555555554,90
+"Logistic, full features",1,0,accrual_drift,0.08333333333333333,12
+"Logistic, full features",1,0,expense_error,0.0,17
+"Logistic, full features",1,0,missed_dividend,1.0,18
+"Logistic, full features",1,0,missed_split,0.06666666666666667,15
+"Logistic, full features",1,0,stale_partial,0.05555555555555555,18
+"Logistic, full features",1,0,stale_price,0.1,10
+"Logistic, full features",1,0,all,0.24444444444444444,90
+Gradient boosting,1,0,accrual_drift,0.16666666666666666,12
+Gradient boosting,1,0,expense_error,0.0,17
+Gradient boosting,1,0,missed_dividend,0.8888888888888888,18
+Gradient boosting,1,0,missed_split,0.0,15
+Gradient boosting,1,0,stale_partial,0.05555555555555555,18
+Gradient boosting,1,0,stale_price,0.1,10
+Gradient boosting,1,0,all,0.2222222222222222,90
+Random forest,1,0,accrual_drift,0.25,12
+Random forest,1,0,expense_error,0.0,17
+Random forest,1,0,missed_dividend,0.6666666666666666,18
+Random forest,1,0,missed_split,0.13333333333333333,15
+Random forest,1,0,stale_partial,0.05555555555555555,18
+Random forest,1,0,stale_price,0.1,10
+Random forest,1,0,all,0.2111111111111111,90
+Random review (no information),1,1,accrual_drift,0.23529411764705882,17
+Random review (no information),1,1,expense_error,0.0,18
+Random review (no information),1,1,missed_dividend,0.05555555555555555,18
+Random review (no information),1,1,missed_split,0.0,15
+Random review (no information),1,1,stale_partial,0.0,9
+Random review (no information),1,1,stale_price,0.0,19
+Random review (no information),1,1,all,0.052083333333333336,96
+Rule: benchmark-adjusted move,1,1,accrual_drift,0.17647058823529413,17
+Rule: benchmark-adjusted move,1,1,expense_error,0.0,18
+Rule: benchmark-adjusted move,1,1,missed_dividend,0.1111111111111111,18
+Rule: benchmark-adjusted move,1,1,missed_split,0.06666666666666667,15
+Rule: benchmark-adjusted move,1,1,stale_partial,0.2222222222222222,9
+Rule: benchmark-adjusted move,1,1,stale_price,0.10526315789473684,19
+Rule: benchmark-adjusted move,1,1,all,0.10416666666666667,96
+"Logistic, M1 features",1,1,accrual_drift,0.17647058823529413,17
+"Logistic, M1 features",1,1,expense_error,0.0,18
+"Logistic, M1 features",1,1,missed_dividend,1.0,18
+"Logistic, M1 features",1,1,missed_split,0.0,15
+"Logistic, M1 features",1,1,stale_partial,0.3333333333333333,9
+"Logistic, M1 features",1,1,stale_price,0.05263157894736842,19
+"Logistic, M1 features",1,1,all,0.2604166666666667,96
+"Logistic, full features",1,1,accrual_drift,0.11764705882352941,17
+"Logistic, full features",1,1,expense_error,0.05555555555555555,18
+"Logistic, full features",1,1,missed_dividend,1.0,18
+"Logistic, full features",1,1,missed_split,0.0,15
+"Logistic, full features",1,1,stale_partial,0.0,9
+"Logistic, full features",1,1,stale_price,0.05263157894736842,19
+"Logistic, full features",1,1,all,0.22916666666666666,96
+Gradient boosting,1,1,accrual_drift,0.17647058823529413,17
+Gradient boosting,1,1,expense_error,0.0,18
+Gradient boosting,1,1,missed_dividend,0.9444444444444444,18
+Gradient boosting,1,1,missed_split,0.0,15
+Gradient boosting,1,1,stale_partial,0.0,9
+Gradient boosting,1,1,stale_price,0.10526315789473684,19
+Gradient boosting,1,1,all,0.22916666666666666,96
+Random forest,1,1,accrual_drift,0.23529411764705882,17
+Random forest,1,1,expense_error,0.0,18
+Random forest,1,1,missed_dividend,0.7222222222222222,18
+Random forest,1,1,missed_split,0.06666666666666667,15
+Random forest,1,1,stale_partial,0.2222222222222222,9
+Random forest,1,1,stale_price,0.05263157894736842,19
+Random forest,1,1,all,0.21875,96
+Random review (no information),1,2,accrual_drift,0.1,20
+Random review (no information),1,2,expense_error,0.0,21
+Random review (no information),1,2,missed_dividend,0.15384615384615385,13
+Random review (no information),1,2,missed_split,0.0,15
+Random review (no information),1,2,stale_partial,0.10526315789473684,19
+Random review (no information),1,2,stale_price,0.0625,16
+Random review (no information),1,2,all,0.0673076923076923,104
+Rule: benchmark-adjusted move,1,2,accrual_drift,0.2,20
+Rule: benchmark-adjusted move,1,2,expense_error,0.14285714285714285,21
+Rule: benchmark-adjusted move,1,2,missed_dividend,0.07692307692307693,13
+Rule: benchmark-adjusted move,1,2,missed_split,0.06666666666666667,15
+Rule: benchmark-adjusted move,1,2,stale_partial,0.05263157894736842,19
+Rule: benchmark-adjusted move,1,2,stale_price,0.0625,16
+Rule: benchmark-adjusted move,1,2,all,0.10576923076923077,104
+"Logistic, M1 features",1,2,accrual_drift,0.2,20
+"Logistic, M1 features",1,2,expense_error,0.047619047619047616,21
+"Logistic, M1 features",1,2,missed_dividend,1.0,13
+"Logistic, M1 features",1,2,missed_split,0.0,15
+"Logistic, M1 features",1,2,stale_partial,0.10526315789473684,19
+"Logistic, M1 features",1,2,stale_price,0.125,16
+"Logistic, M1 features",1,2,all,0.21153846153846154,104
+"Logistic, full features",1,2,accrual_drift,0.15,20
+"Logistic, full features",1,2,expense_error,0.0,21
+"Logistic, full features",1,2,missed_dividend,1.0,13
+"Logistic, full features",1,2,missed_split,0.06666666666666667,15
+"Logistic, full features",1,2,stale_partial,0.0,19
+"Logistic, full features",1,2,stale_price,0.0625,16
+"Logistic, full features",1,2,all,0.17307692307692307,104
+Gradient boosting,1,2,accrual_drift,0.2,20
+Gradient boosting,1,2,expense_error,0.0,21
+Gradient boosting,1,2,missed_dividend,1.0,13
+Gradient boosting,1,2,missed_split,0.0,15
+Gradient boosting,1,2,stale_partial,0.10526315789473684,19
+Gradient boosting,1,2,stale_price,0.125,16
+Gradient boosting,1,2,all,0.20192307692307693,104
+Random forest,1,2,accrual_drift,0.1,20
+Random forest,1,2,expense_error,0.09523809523809523,21
+Random forest,1,2,missed_dividend,0.8461538461538461,13
+Random forest,1,2,missed_split,0.06666666666666667,15
+Random forest,1,2,stale_partial,0.10526315789473684,19
+Random forest,1,2,stale_price,0.0,16
+Random forest,1,2,all,0.17307692307692307,104
+Random review (no information),1,3,accrual_drift,0.09090909090909091,11
+Random review (no information),1,3,expense_error,0.07692307692307693,13
+Random review (no information),1,3,missed_dividend,0.0,9
+Random review (no information),1,3,missed_split,0.0,16
+Random review (no information),1,3,stale_partial,0.0,17
+Random review (no information),1,3,stale_price,0.125,16
+Random review (no information),1,3,all,0.04878048780487805,82
+Rule: benchmark-adjusted move,1,3,accrual_drift,0.09090909090909091,11
+Rule: benchmark-adjusted move,1,3,expense_error,0.0,13
+Rule: benchmark-adjusted move,1,3,missed_dividend,0.0,9
+Rule: benchmark-adjusted move,1,3,missed_split,0.0625,16
+Rule: benchmark-adjusted move,1,3,stale_partial,0.0,17
+Rule: benchmark-adjusted move,1,3,stale_price,0.0,16
+Rule: benchmark-adjusted move,1,3,all,0.024390243902439025,82
+"Logistic, M1 features",1,3,accrual_drift,0.2727272727272727,11
+"Logistic, M1 features",1,3,expense_error,0.07692307692307693,13
+"Logistic, M1 features",1,3,missed_dividend,1.0,9
+"Logistic, M1 features",1,3,missed_split,0.0625,16
+"Logistic, M1 features",1,3,stale_partial,0.11764705882352941,17
+"Logistic, M1 features",1,3,stale_price,0.1875,16
+"Logistic, M1 features",1,3,all,0.23170731707317074,82
+"Logistic, full features",1,3,accrual_drift,0.09090909090909091,11
+"Logistic, full features",1,3,expense_error,0.0,13
+"Logistic, full features",1,3,missed_dividend,1.0,9
+"Logistic, full features",1,3,missed_split,0.0625,16
+"Logistic, full features",1,3,stale_partial,0.058823529411764705,17
+"Logistic, full features",1,3,stale_price,0.0625,16
+"Logistic, full features",1,3,all,0.15853658536585366,82
+Gradient boosting,1,3,accrual_drift,0.18181818181818182,11
+Gradient boosting,1,3,expense_error,0.0,13
+Gradient boosting,1,3,missed_dividend,1.0,9
+Gradient boosting,1,3,missed_split,0.0,16
+Gradient boosting,1,3,stale_partial,0.0,17
+Gradient boosting,1,3,stale_price,0.0,16
+Gradient boosting,1,3,all,0.13414634146341464,82
+Random forest,1,3,accrual_drift,0.18181818181818182,11
+Random forest,1,3,expense_error,0.07692307692307693,13
+Random forest,1,3,missed_dividend,1.0,9
+Random forest,1,3,missed_split,0.0,16
+Random forest,1,3,stale_partial,0.058823529411764705,17
+Random forest,1,3,stale_price,0.125,16
+Random forest,1,3,all,0.18292682926829268,82
+Random review (no information),1,4,accrual_drift,0.2857142857142857,14
+Random review (no information),1,4,expense_error,0.0,17
+Random review (no information),1,4,missed_dividend,0.0,11
+Random review (no information),1,4,missed_split,0.0,13
+Random review (no information),1,4,stale_partial,0.05555555555555555,18
+Random review (no information),1,4,stale_price,0.3333333333333333,12
+Random review (no information),1,4,all,0.10588235294117647,85
+Rule: benchmark-adjusted move,1,4,accrual_drift,0.0,14
+Rule: benchmark-adjusted move,1,4,expense_error,0.058823529411764705,17
+Rule: benchmark-adjusted move,1,4,missed_dividend,0.0,11
+Rule: benchmark-adjusted move,1,4,missed_split,0.0,13
+Rule: benchmark-adjusted move,1,4,stale_partial,0.05555555555555555,18
+Rule: benchmark-adjusted move,1,4,stale_price,0.08333333333333333,12
+Rule: benchmark-adjusted move,1,4,all,0.03529411764705882,85
+"Logistic, M1 features",1,4,accrual_drift,0.21428571428571427,14
+"Logistic, M1 features",1,4,expense_error,0.0,17
+"Logistic, M1 features",1,4,missed_dividend,1.0,11
+"Logistic, M1 features",1,4,missed_split,0.0,13
+"Logistic, M1 features",1,4,stale_partial,0.0,18
+"Logistic, M1 features",1,4,stale_price,0.08333333333333333,12
+"Logistic, M1 features",1,4,all,0.17647058823529413,85
+"Logistic, full features",1,4,accrual_drift,0.0,14
+"Logistic, full features",1,4,expense_error,0.0,17
+"Logistic, full features",1,4,missed_dividend,1.0,11
+"Logistic, full features",1,4,missed_split,0.07692307692307693,13
+"Logistic, full features",1,4,stale_partial,0.0,18
+"Logistic, full features",1,4,stale_price,0.16666666666666666,12
+"Logistic, full features",1,4,all,0.16470588235294117,85
+Gradient boosting,1,4,accrual_drift,0.07142857142857142,14
+Gradient boosting,1,4,expense_error,0.058823529411764705,17
+Gradient boosting,1,4,missed_dividend,0.9090909090909091,11
+Gradient boosting,1,4,missed_split,0.0,13
+Gradient boosting,1,4,stale_partial,0.1111111111111111,18
+Gradient boosting,1,4,stale_price,0.08333333333333333,12
+Gradient boosting,1,4,all,0.17647058823529413,85
+Random forest,1,4,accrual_drift,0.07142857142857142,14
+Random forest,1,4,expense_error,0.058823529411764705,17
+Random forest,1,4,missed_dividend,0.9090909090909091,11
+Random forest,1,4,missed_split,0.0,13
+Random forest,1,4,stale_partial,0.0,18
+Random forest,1,4,stale_price,0.0,12
+Random forest,1,4,all,0.1411764705882353,85
