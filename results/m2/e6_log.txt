@@ -1,0 +1,11 @@
+[15:29:35] a: placebo repeat 0 done
+[15:30:41] a: placebo repeat 1 done
+[15:30:59] b/c: repeat 0 done
+[15:31:00] b/c: repeat 1 done
+[15:31:00] b/c: repeat 2 done
+[15:31:00] b/c: repeat 3 done
+[15:31:01] b/c: repeat 4 done
+[15:31:01] d: reversal check done
+[15:31:49] e: mutual fund done
+[15:32:45] e: ETF done
+[15:32:45] done

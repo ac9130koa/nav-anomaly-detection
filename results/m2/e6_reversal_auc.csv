@@ -1,0 +1,7 @@
+method,auc_reversal,n_days,n_reversing
+Rule: benchmark-adjusted move,0.38921957671957674,150,24
+60-day z-score alone,0.7073412698412698,150,24
+Gap to peer median alone,0.38822751322751325,150,24
+"Logistic, M1 features",0.7549603174603174,150,24
+Gradient boosting,0.7293320105820107,150,24
+Isolation forest (no labels),0.6031746031746031,150,24

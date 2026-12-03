@@ -1,0 +1,13 @@
+[15:25:36] b: calibration done
+[15:25:39] a: in-distribution repeat 0 done
+[15:25:42] a: in-distribution repeat 1 done
+[15:25:45] a: in-distribution repeat 2 done
+[15:25:48] a: in-distribution repeat 3 done
+[15:25:51] a: in-distribution repeat 4 done
+[15:26:12] a: unseen-type repeat 0 done
+[15:26:34] a: unseen-type repeat 1 done
+[15:26:51] a: holdout done
+[15:27:08] d: rate 0.005 done
+[15:27:24] d: rate 0.01 done
+[15:27:41] d: rate 0.02 done
+[15:27:41] done
