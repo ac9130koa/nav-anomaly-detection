@@ -1,0 +1,22 @@
+# No data in this repository: everything is downloaded at run time
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.pkl
+*.feather
+# ...except the small Milestone 2 result tables, which are committed
+!results/m2/*.csv
+!results/m2/tables/*.csv
+outputs/
+cache/
+.yfinance_cache/
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
